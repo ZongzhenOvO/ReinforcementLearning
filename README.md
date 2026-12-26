@@ -4,7 +4,7 @@
 
 这份笔记跟随赵世钰老师的《强化学习的数学原理》，从格子世界里的一个选择出发，用 10 课串起价值评估、策略改进和 Actor-Critic。
 
-[▶ 课程导览](https://www.bilibili.com/video/BV1sd4y167NS/?p=1) · [📖 仓库教材](./Book-all-in-one.pdf) · [📚 官方课程资料](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) · [🧩 两步决策练习](#两步决策练习)
+[▶ 课程导览](https://www.bilibili.com/video/BV1sd4y167NS/?p=1) · [📖 仓库教材](./books_and_slides\Book-all-in-one.pdf) · [📚 官方课程资料](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) · [🧩 两步决策练习](#两步决策练习)
 
 ## 学习路线
 
@@ -30,7 +30,7 @@ flowchart LR
 
 ## 逐课导航
 
-点击分集号可从该课的第一段开始播放。课件对应录课版本，页码从 [PDF](./Book-all-in-one.pdf) 封面算起，封面为第 1 页。
+点击分集号可从该课的第一段开始播放。课件对应录课版本，页码从 [PDF](./books_and_slides\Book-all-in-one.pdf) 封面算起，封面为第 1 页。
 
 | 课次与主题 | B 站分集 | 课件 | 教材起始页 | 学完试着回答 |
 | :--- | :--- | :---: | ---: | :--- |

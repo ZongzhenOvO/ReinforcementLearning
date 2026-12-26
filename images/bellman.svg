@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="150" viewBox="0 0 720 150" role="img" aria-labelledby="title">
+  <title id="title">S 到 A 的奖励为 0，A 到终点的奖励为 10</title>
+  <rect width="720" height="150" rx="16" fill="#f4f7fc"/>
+  <g stroke="#506489" stroke-width="3" fill="none">
+    <path d="M123 80H307m-11-8 11 8-11 8M403 80H587m-11-8 11 8-11 8"/>
+    <circle cx="80" cy="80" r="39" fill="#dbeafe" stroke="#4472bb"/>
+    <circle cx="360" cy="80" r="39" fill="#dbeafe" stroke="#4472bb"/>
+    <circle cx="640" cy="80" r="39" fill="#d1fae5" stroke="#19856b"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#19335c">
+    <text x="80" y="89">S</text><text x="360" y="89">A</text>
+    <text x="640" y="87" font-size="19" fill="#0c6852">END</text>
+    <g font-size="21"><text x="215" y="58">+0</text><text x="495" y="58">+10</text></g>
+  </g>
+</svg>
